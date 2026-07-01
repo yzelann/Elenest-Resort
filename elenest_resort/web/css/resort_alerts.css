@@ -1,0 +1,73 @@
+/**
+ * Elenest Resort — SweetAlert2 theme overrides
+ * Matches Flutter app theme (#D84373)
+ */
+:root {
+  --resort-primary: #d84373;
+  --resort-primary-dark: #b83260;
+  --resort-success: #2e7d32;
+  --resort-error: #c62828;
+  --resort-warning: #ed6c02;
+  --resort-info: #0288d1;
+  --resort-text: #1a1a1a;
+  --resort-muted: #5f6368;
+}
+
+.resort-swal-popup {
+  border-radius: 16px !important;
+  padding: 1.5rem 1.25rem 1.25rem !important;
+  font-family: "Segoe UI", system-ui, -apple-system, sans-serif !important;
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.18) !important;
+}
+
+.resort-swal-title {
+  color: var(--resort-text) !important;
+  font-size: 1.25rem !important;
+  font-weight: 700 !important;
+  letter-spacing: -0.01em !important;
+}
+
+.resort-swal-text {
+  color: var(--resort-muted) !important;
+  font-size: 0.95rem !important;
+  line-height: 1.5 !important;
+}
+
+.resort-swal-confirm {
+  border-radius: 10px !important;
+  font-weight: 600 !important;
+  font-size: 0.9rem !important;
+  padding: 0.65rem 1.5rem !important;
+  box-shadow: none !important;
+}
+
+.resort-swal-confirm--success {
+  background-color: var(--resort-success) !important;
+}
+
+.resort-swal-confirm--error {
+  background-color: var(--resort-error) !important;
+}
+
+.resort-swal-confirm--warning {
+  background-color: var(--resort-warning) !important;
+}
+
+.resort-swal-confirm--info {
+  background-color: var(--resort-info) !important;
+}
+
+.resort-swal-confirm--primary {
+  background-color: var(--resort-primary) !important;
+}
+
+.resort-swal-confirm:focus {
+  box-shadow: 0 0 0 3px rgba(216, 67, 115, 0.35) !important;
+}
+
+@media (max-width: 480px) {
+  .resort-swal-popup {
+    width: calc(100vw - 2rem) !important;
+    margin: 0 1rem !important;
+  }
+}

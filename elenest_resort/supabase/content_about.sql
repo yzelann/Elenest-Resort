@@ -1,0 +1,14 @@
+-- About page content (resort profile + story / credential cards)
+-- Run these files SEPARATELY in Supabase Dashboard → SQL Editor (one paste per run):
+--
+-- 1. content_about_schema.sql          — table, migration, indexes, RLS
+-- 2. content_about_profile.sql         — resort profile (singleton)
+-- 3. content_about_story_our_story.sql — story card
+-- 4. content_about_story_mission.sql   — story card
+-- 5. content_about_story_vision.sql    — story card
+-- 6. content_about_credential_hospitality.sql — credential card (optional)
+--
+-- Row model:
+--   profile    → id = 'profile', kind = 'profile'
+--   story      → id = 'about-story-<slug>', kind = 'story'
+--   credential → id = 'about-credential-<slug>', kind = 'credential'
